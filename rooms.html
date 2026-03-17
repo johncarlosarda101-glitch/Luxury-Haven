@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rooms — Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container inner">
+        <a href="index.html" class="logo">Luxury Haven</a>
+        <button class="nav-toggle" style="background:none;border:none;font-size:1.2rem;cursor:pointer;">☰</button>
+        <nav class="links">
+          <a href="rooms.html">Rooms</a>
+          <a href="booking.html">Booking</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="blog.html">Blog</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="signup.html" class="signup-link">Sign Up</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html" style="display:none;">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px;">
+          <div>
+            <h1>Our Rooms</h1>
+            <p class="text-muted">Choose a room that suits your style – from modern comforts to the highest luxury.</p>
+          </div>
+          <div style="display:flex; gap:12px; align-items:center;">
+            <label style="font-weight:600;">Search:</label>
+            <input id="roomSearch" type="text" placeholder="Search rooms..." style="padding:10px 14px; border:1px solid rgba(148,163,184,0.6); border-radius:12px; min-width:220px;" />
+          </div>
+        </div>
+
+        <div id="roomGrid" class="grid grid-3" style="margin-top:24px;">
+          <article class="card" data-name="standard room">
+            <img src="https://www.riversidehotel.com.au/wp-content/uploads/2016/01/RH-12.jpg" alt="Standard Room" />
+            <div class="card-body">
+              <h3>Standard Room</h3>
+              <p>Comfortable and affordable with all the essentials for a relaxing stay.</p>
+              <a class="button" href="booking.html">Book Now</a>
+            </div>
+          </article>
+          <article class="card" data-name="deluxe room">
+            <img src="https://manilahotel.b-cdn.net/wp-content/uploads/2020/06/Superior-DeLuxe-Room_TB.jpg" alt="Deluxe Room" />
+            <div class="card-body">
+              <h3>Deluxe Room</h3>
+              <p>Spacious room with city views, king bed, and luxury amenities.</p>
+              <a class="button" href="booking.html">Book Now</a>
+            </div>
+          </article>
+          <article class="card" data-name="executive suite">
+            <img src="https://assets.sandsresortsmacao.cn/content/sandsmacao/hotel/2020/executive-suite/sm_executive-suite_gallery_750x510_1-1.jpg" alt="Executive Suite" />
+            <div class="card-body">
+              <h3>Executive Suite</h3>
+              <p>Signature suite with separate lounge, premium bedding, and exclusive perks.</p>
+              <a class="button" href="booking.html">Book Now</a>
+            </div>
+          </article>
+          <article class="card" data-name="luxury suite">
+            <img src="https://bookyourluxuryhotelsuite.com/wp-content/uploads/2018/12/Deluxe_Suite_Gulf_Hotel_Bahrain-1024x768.jpg" alt="Luxury Suite" />
+            <div class="card-body">
+              <h3>Luxury Suite</h3>
+              <p>Designed for guests seeking extra space, premium amenities, and personalized service.</p>
+              <a class="button" href="booking.html">Book Now</a>
+            </div>
+          </article>
+          <article class="card" data-name="presidential suite">
+            <img src="https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/125/2024/01/11070847/DSC_8653-1-e1704957038942.jpg" alt="Presidential Suite" />
+            <div class="card-body">
+              <h3>Presidential Suite</h3>
+              <p>Private oasis with panoramic views, personal butler, and spacious living areas.</p>
+              <a class="button" href="booking.html">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Luxury Haven Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

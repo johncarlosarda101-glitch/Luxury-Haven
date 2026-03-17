@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking — Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container inner">
+        <a href="index.html" class="logo">Luxury Haven</a>
+        <button class="nav-toggle" style="background:none;border:none;font-size:1.2rem;cursor:pointer;">☰</button>
+        <nav class="links">
+          <a href="rooms.html">Rooms</a>
+          <a href="booking.html">Booking</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="blog.html">Blog</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="signup.html" class="signup-link">Sign Up</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html" style="display:none;">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container" style="max-width: 600px;">
+        <h1>Book Your Stay</h1>
+        <p class="text-muted">You must be logged in to book. Your booking will appear in the admin dashboard.</p>
+
+        <div id="bookingUserDetails" class="text-muted" style="margin-bottom:12px;"></div>
+
+        <form id="bookingForm" class="card" style="margin-top:28px; padding:24px;">
+          <label style="display:block; margin-bottom:10px; font-weight:600;">Room Type</label>
+          <select id="roomType" style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px; margin-bottom:18px;">
+            <option value="Standard Room">Standard Room</option>
+            <option value="Deluxe Room">Deluxe Room</option>
+            <option value="Executive Suite">Executive Suite</option>
+            <option value="Luxury Suite">Luxury Suite</option>
+            <option value="Presidential Suite">Presidential Suite</option>
+          </select>
+
+          <label style="display:block; margin-bottom:10px; font-weight:600;">Check in</label>
+          <input id="checkIn" type="date" style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px; margin-bottom:18px;" />
+
+          <label style="display:block; margin-bottom:10px; font-weight:600;">Check out</label>
+          <input id="checkOut" type="date" style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px; margin-bottom:18px;" />
+
+          <label style="display:block; margin-bottom:10px; font-weight:600;">Payment method</label>
+          <select id="paymentMethod" style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px; margin-bottom:18px;">
+            <option value="Hotel Payment">Pay at hotel (Cash)</option>
+            <option value="Credit Card">Credit card</option>
+            <option value="PayPal">PayPal</option>
+            <option value="On-site">On-site (invoice)</option>
+          </select>
+
+          <label style="display:block; margin-bottom:10px; font-weight:600;">Payment notes (optional)</label>
+          <input id="paymentDetails" type="text" placeholder="e.g. last 4 digits or PayPal email" style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px; margin-bottom:18px;" />
+
+          <button class="button" type="submit" style="width:100%;">Reserve</button>
+          <p style="margin-top:12px; color:var(--muted); font-size:0.95rem;">Your booking will be saved and visible in the admin dashboard.</p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Luxury Haven Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

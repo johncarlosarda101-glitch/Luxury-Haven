@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up — Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container inner">
+        <a href="index.html" class="logo">Luxury Haven</a>
+        <button class="nav-toggle" style="background:none;border:none;font-size:1.2rem;cursor:pointer;">☰</button>
+        <nav class="links">
+          <a href="rooms.html">Rooms</a>
+          <a href="booking.html">Booking</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="blog.html">Blog</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html" style="display:none;">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container" style="max-width: 420px;">
+        <h1>Create Account</h1>
+        <form id="signupForm" class="card" style="margin-top:24px; padding:24px;">
+          <label style="display:block; font-weight:600; margin-top:16px;">Name</label>
+          <input id="signupName" type="text" required style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+
+          <label style="display:block; font-weight:600; margin-top:16px;">Email</label>
+          <input id="signupEmail" type="email" required style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+
+          <label style="display:block; font-weight:600; margin-top:16px;">Password</label>
+          <div style="position:relative;">
+            <input id="signupPassword" type="password" required style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+            <button type="button" class="password-toggle" data-target="signupPassword" style="position:absolute; top:50%; right:12px; transform:translateY(-50%); border:none; background:none; cursor:pointer; font-size:0.9rem; color:rgba(31,41,55,0.7);">Show</button>
+          </div>
+
+          <label style="display:block; font-weight:600; margin-top:16px;">Confirm Password</label>
+          <div style="position:relative;">
+            <input id="signupConfirm" type="password" required style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+            <button type="button" class="password-toggle" data-target="signupConfirm" style="position:absolute; top:50%; right:12px; transform:translateY(-50%); border:none; background:none; cursor:pointer; font-size:0.9rem; color:rgba(31,41,55,0.7);">Show</button>
+          </div>
+
+          <button class="button" style="margin-top:18px; width:100%;">Create Account</button>
+          <p id="signupMessage" style="color:#ef4444; margin-top:12px; display:none;">Please fix the errors above to continue.</p>
+          <p style="margin-top:14px; font-size:0.95rem; color:var(--muted);">Already have an account? <a href="login.html">Sign in</a></p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Luxury Haven Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

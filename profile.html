@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile — Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container inner">
+        <a href="index.html" class="logo">Luxury Haven</a>
+        <button class="nav-toggle" style="background:none;border:none;font-size:1.2rem;cursor:pointer;">☰</button>
+        <nav class="links">
+          <a href="rooms.html">Rooms</a>
+          <a href="booking.html">Booking</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="blog.html">Blog</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="signup.html" class="signup-link">Sign Up</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html" style="display:none;">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section" id="profilePage">
+      <div class="container" style="max-width:900px;">
+        <div id="profileLoginContainer">
+          <div style="max-width:420px; margin:0 auto;">
+            <h1>Sign In</h1>
+            <form id="profileLoginForm" class="card" style="margin-top:24px; padding:24px;">
+              <label style="display:block; font-weight:600; margin-top:16px;">Name</label>
+              <input id="profileLoginName" type="text" style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+
+              <label style="display:block; font-weight:600; margin-top:16px;">Email</label>
+              <input id="profileLoginEmail" type="email" required style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+
+              <label style="display:block; font-weight:600; margin-top:16px;">Password</label>
+              <div style="position:relative;">
+                <input id="profileLoginPassword" type="password" required style="width:100%; padding:12px; border:1px solid rgba(148,163,184,0.6); border-radius:12px;" />
+                <button type="button" class="password-toggle" data-target="profileLoginPassword" style="position:absolute; top:50%; right:12px; transform:translateY(-50%); border:none; background:none; cursor:pointer; font-size:0.9rem; color:rgba(31,41,55,0.7);">Show</button>
+              </div>
+
+              <button class="button" style="margin-top:18px; width:100%;">Sign In</button>
+              <p id="profileLoginMessage" style="color:#ef4444; margin-top:12px; display:none;">Please use a valid email and password (min 6 characters).</p>
+              <p style="margin-top:14px; font-size:0.95rem; color:var(--muted);">Don't have an account? <a href="signup.html">Sign up</a></p>
+            </form>
+          </div>
+        </div>
+
+        <div id="profileContent" style="display:none;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+            <div>
+              <h1>Your Profile</h1>
+              <p class="text-muted">View your account details, bookings, and restaurant orders.</p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:24px;">
+            <div class="card-body">
+              <h3>Account</h3>
+              <p><strong>Name:</strong> <span id="profileName"></span></p>
+              <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+              <p><strong>Last login:</strong> <span id="profileLastLogin"></span></p>
+              <button class="button" style="margin-top:18px;" id="profileLogout">Log out</button>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:24px;">
+            <div class="card-body">
+              <h3>Your Bookings</h3>
+              <div id="profileBookings">
+                <p class="text-muted">No bookings found yet.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:24px;">
+            <div class="card-body">
+              <h3>Your Orders</h3>
+              <div id="profileOrders">
+                <p class="text-muted">No orders found yet.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Luxury Haven Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

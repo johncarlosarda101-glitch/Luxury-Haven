@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant — Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container inner">
+        <a href="index.html" class="logo">Luxury Haven</a>
+        <button class="nav-toggle" style="background:none;border:none;font-size:1.2rem;cursor:pointer;">☰</button>
+        <nav class="links">
+          <a href="rooms.html">Rooms</a>
+          <a href="booking.html">Booking</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="blog.html">Blog</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="signup.html" class="signup-link">Sign Up</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html" style="display:none;">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <h1>Restaurant Menu</h1>
+        <p class="text-muted">Order from our chef-selected menu and enjoy in-room dining or in our dining hall.</p>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-top:18px;">
+          <div id="orderUserDetails" class="text-muted"></div>
+          <div style="display:flex; gap:12px;">
+            <button class="button category-tab" data-category="all">All</button>
+            <button class="button category-tab" data-category="breakfast">Breakfast</button>
+            <button class="button category-tab" data-category="lunch">Lunch</button>
+            <button class="button category-tab" data-category="dinner">Dinner</button>
+            <button class="button category-tab" data-category="buffet">Buffet</button>
+          </div>
+        </div>
+
+        <section class="card" style="margin-top:30px; padding:20px;">
+          <h2 style="margin-top:0;">Your Order</h2>
+          <div id="cart" style="min-height:120px;">
+            <p class="text-muted">Your cart is empty. Add an item to get started.</p>
+          </div>
+          <div style="margin-top:14px; display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="button" id="checkoutButton" style="flex:1; min-width:150px;">Checkout</button>
+            <button class="button" id="clearCartButton" style="flex:1; min-width:150px; background:#374151;">Clear Cart</button>
+          </div>
+        </section>
+
+        <div id="menuGrid" class="grid grid-3" style="margin-top:24px;">
+          <article class="card menu-item" data-category="breakfast">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" alt="Breakfast Bowl" />
+            <div class="card-body">
+              <h3>Sunrise Bowl</h3>
+              <p>Granola, fruit, and Greek yogurt topped with honey and toasted nuts.</p>
+              <button class="button order-btn" data-name="Sunrise Bowl" data-price="18">Order</button>
+            </div>
+          </article>
+          <article class="card menu-item" data-category="lunch">
+            <img src="https://www.thecookierookie.com/wp-content/uploads/2023/05/featured-grilled-salmon-recipe.jpg" alt="Grilled Salmon" />
+            <div class="card-body">
+              <h3>Grilled Salmon</h3>
+              <p>Salmon fillet with lemon herb sauce and seasonal vegetables.</p>
+              <button class="button order-btn" data-name="Grilled Salmon" data-price="32">Order</button>
+            </div>
+          </article>
+          <article class="card menu-item" data-category="dinner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgQCiOwGdF3XZZbgqFrkoV4wbA6M1QPVLM3A&s" alt="Signature Dessert" />
+            <div class="card-body">
+              <h3>Signature Dessert</h3>
+              <p>Decadent dessert crafted by our pastry chef daily.</p>
+              <button class="button order-btn" data-name="Signature Dessert" data-price="18">Order</button>
+            </div>
+          </article>
+          <article class="card menu-item" data-category="buffet">
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=80" alt="Buffet Spread" />
+            <div class="card-body">
+              <h3>Weekend Buffet</h3>
+              <p>All-you-can-eat buffet with live carving station and desserts.</p>
+              <button class="button order-btn" data-name="Weekend Buffet" data-price="55">Order</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Luxury Haven Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

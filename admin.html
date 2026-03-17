@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admin-dashboard">
+    <header class="navbar">
+      <div class="container inner">
+        <a href="index.html" class="logo">Luxury Haven</a>
+        <button class="nav-toggle" style="background:none;border:none;font-size:1.2rem;cursor:pointer;">☰</button>
+        <nav class="links">
+          <a href="rooms.html">Rooms</a>
+          <a href="booking.html">Booking</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="blog.html">Blog</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="signup.html" class="signup-link">Sign Up</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html" style="display:none;">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+          <div>
+            <h1>Admin Dashboard</h1>
+            <p class="text-muted">You are signed in as admin. Use the options below to manage site content.</p>
+          </div>
+          <button id="logoutButton" class="button" style="background:#ef4444;">Log out</button>
+        </div>
+
+        <div class="grid grid-3" style="margin-top:24px;">
+          <article class="card">
+            <div class="card-body">
+              <h3>Available Rooms</h3>
+              <p class="text-muted" style="margin-bottom:12px;">Manage room availability (0–100).</p>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <button class="button" id="decreaseRooms" style="padding:8px 12px;">–</button>
+                <span id="availableRoomsValue" style="font-weight:700;">100</span>
+                <button class="button" id="increaseRooms" style="padding:8px 12px;">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Available Tables</h3>
+              <p class="text-muted" style="margin-bottom:12px;">Manage restaurant table availability (0–50).</p>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <button class="button" id="decreaseTables" style="padding:8px 12px;">–</button>
+                <span id="availableTablesValue" style="font-weight:700;">50</span>
+                <button class="button" id="increaseTables" style="padding:8px 12px;">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Manage Blog Posts</h3>
+              <p>Create and edit blog posts for website visitors.</p>
+              <a class="button" href="blog.html">Manage</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Customer Reviews</h3>
+              <p>Moderate and respond to guest reviews.</p>
+              <a class="button" href="reviews.html">Moderate</a>
+            </div>
+          </article>
+        </div>
+
+        <section class="section" style="padding-top:24px;">
+          <div class="container">
+            <h2>Site Records</h2>
+            <p class="text-muted">All customers, bookings, and restaurant orders are recorded here.</p>
+
+            <div class="card" style="margin-top:20px;">
+              <div class="card-body">
+                <h3>Customers</h3>
+                <div class="table-wrapper">
+                  <table class="dashboard-table">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Last Login</th>
+                      </tr>
+                    </thead>
+                    <tbody id="adminCustomers">
+                      <tr><td colspan="3" class="text-muted">No customer records yet.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="card" style="margin-top:20px;">
+              <div class="card-body">
+                <h3>Bookings</h3>
+                <div class="table-wrapper">
+                  <table class="dashboard-table">
+                    <thead>
+                      <tr>
+                        <th>Booked At</th>
+                        <th>Guest</th>
+                        <th>Email</th>
+                        <th>Room</th>
+                        <th>Check-In</th>
+                        <th>Check-Out</th>
+                        <th>Payment</th>
+                      </tr>
+                    </thead>
+                    <tbody id="adminBookings">
+                      <tr><td colspan="6" class="text-muted">No bookings yet.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="card" style="margin-top:20px;">
+              <div class="card-body">
+                <h3>Orders</h3>
+                <div class="table-wrapper">
+                  <table class="dashboard-table">
+                    <thead>
+                      <tr>
+                        <th>Ordered At</th>
+                        <th>Guest</th>
+                        <th>Email</th>
+                        <th>Items</th>
+                        <th>Total</th>
+                      </tr>
+                    </thead>
+                    <tbody id="adminOrders">
+                      <tr><td colspan="5" class="text-muted">No orders yet.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Luxury Haven Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
